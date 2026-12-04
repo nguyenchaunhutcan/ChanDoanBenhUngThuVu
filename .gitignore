@@ -1,0 +1,41 @@
+# Python và môi trường phát triển
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dữ liệu, checkpoint và đầu ra thí nghiệm
+/data/
+/archive/
+/BreaKHis_v1/
+/test_app_8_lop/
+/models/
+/checkpoints/
+/results/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Tài liệu báo cáo và notebooks phân tích
+/paper/
+/report/
+/reports/
+/notebooks/
+*.pdf
+*.doc
+*.docx
+report.md
+report.html
